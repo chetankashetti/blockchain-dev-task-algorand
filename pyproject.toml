@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "blockchain_dev_assessment"
+version = "0.1.0"
+description = "Algorand smart contracts"
+authors = ["chetan kashetty <chetankashetty@gmail.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+# Use 3.12.x so dependencies (e.g. coincurve) have pre-built wheels; 3.14 triggers source builds that fail
+python = ">=3.12,<3.13"
+algokit-utils = "^4.0.0"
+python-dotenv = "^1.0.0"
+algorand-python = "^3"
+algorand-python-testing = "^1"
+# Pin coincurve <21 to avoid build failure: 21.0.0's hatch expects LICENSE in cffi dist (removed when cffi was vendored)
+coincurve = "<21"
+
+[tool.poetry.group.dev.dependencies]
+algokit-client-generator = "^2.1.0"
+puyapy = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+

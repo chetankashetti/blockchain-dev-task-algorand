@@ -179,3 +179,4 @@ debug_traces/
 .algokit/static-analysis/ # Replace with .algokit/static-analysis/tealer/ to enable snapshot checks in CI
 .algokit/sources
 .env.testnet
+smart_contracts/artifacts
