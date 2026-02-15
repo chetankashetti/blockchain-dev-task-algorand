@@ -23,7 +23,7 @@ Submission for the **Algorand Foundation Blockchain Dev Coding Skill Assessment*
 
 ## Lora explorer evidence (required)
 
-Screenshots below show the deployment flow on **Algorand Testnet** via [Lora](https://testnet.lora.algodev.network/).
+Screenshots below show the deployment flow on **Algorand Testnet** via [Lora](https://lora.algokit.io/testnet).
 
 ### Testnet deployment
 
